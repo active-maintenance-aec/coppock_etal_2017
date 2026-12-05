@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-05T03:57:52Z",
+  "folder": "10.1017_pan.2016.6",
+  "doi": "10.1017/pan.2016.6",
+  "prep": {
+    "deposit": {
+      "status": "cached",
+      "output": "original/README.txt"
+    }
+  },
+  "replications": {
+    "tab_1": {
+      "status": "ok",
+      "artifact": "outputs/tab_1.html",
+      "format": "html"
+    },
+    "tab_2": {
+      "status": "ok",
+      "artifact": "outputs/tab_2.html",
+      "format": "html"
+    },
+    "tab_3": {
+      "status": "ok",
+      "artifact": "outputs/tab_3.html",
+      "format": "html"
+    },
+    "tab_a1": {
+      "status": "ok",
+      "artifact": "outputs/tab_a1.html",
+      "format": "html"
+    },
+    "tab_a2": {
+      "status": "ok",
+      "artifact": "outputs/tab_a2.html",
+      "format": "html"
+    },
+    "fig_1": {
+      "status": "ok",
+      "artifact": "outputs/fig_1.png",
+      "format": "ggplot"
+    },
+    "fig_2": {
+      "status": "ok",
+      "artifact": "outputs/fig_2.png",
+      "format": "ggplot"
+    },
+    "fig_a1": {
+      "status": "ok",
+      "artifact": "outputs/fig_a1.png",
+      "format": "ggplot"
+    }
+  },
+  "study_repo": "active-maintenance-aec/coppock_etal_2017",
+  "study_folder": "coppock_etal_2017"
+}
