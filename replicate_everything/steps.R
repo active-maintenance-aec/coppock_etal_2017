@@ -35,7 +35,6 @@ run_in_repo <- function(script) {
 # Deposit ----
 make_deposit <- function() {
   run_in_repo("download_original.R")
-  run_in_repo("install_attrition.R")
   invisible(TRUE)
 }
 

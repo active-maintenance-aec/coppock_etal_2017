@@ -10,6 +10,16 @@ library(kableExtra)
 library(gridExtra)
 library(attrition)
 
+# The rewrite reads attrition's results by the names 1.0.0 gave them (estimate_lower,
+# std.error_lower, conf.low, and so on). The 0.0.0.9000 the deposit bundles uses other
+# names and reports a variance where 1.0.0 reports a standard error, so an older build
+# would fill the tables with NA rather than fail.
+if (packageVersion("attrition") < "1.0.0") {
+  stop("The maintained rewrite needs attrition 1.0.0 or later, from CRAN; the installed ",
+       "version is ", packageVersion("attrition"), ". The scripts in original/ are written ",
+       "against the deposited 0.0.0.9000.", call. = FALSE)
+}
+
 # Anchors a script run on its own rather than through run_all.R, which is what the
 # reproduction instructions tell a reader they may do.
 here::i_am("maintained/helpers.R")

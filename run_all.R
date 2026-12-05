@@ -1,7 +1,6 @@
 # coppock_etal_2017/run_all.R
-# Runs the whole reproduction in order: fetch and verify the deposited archive, install
-# the attrition package the method lives in, then every published table and figure, then
-# the numbers the text states in prose.
+# Runs the whole reproduction in order: fetch and verify the deposited archive, then every
+# published table and figure, then the numbers the text states in prose.
 # Every script is self-contained and can also be run on its own, except
 # text_section_4_claims.R, which reads output the table and figure scripts write.
 
@@ -11,7 +10,6 @@ here::i_am("run_all.R")
 # Deposited archive ----
 # Downloads from Dataverse on a fresh clone; verifies checksums either way.
 source(here::here("download_original.R"))
-source(here::here("install_attrition.R"))
 
 # Tables ----
 source(here::here("maintained", "table_1_attrition.R"))

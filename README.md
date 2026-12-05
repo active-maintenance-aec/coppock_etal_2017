@@ -74,17 +74,16 @@ repository maintains. See `LICENSE`.
 source("run_all.R")
 ```
 
-That fetches the deposit, verifies its seven files, installs the
-`attrition` package from the deposited source tarball if it is not
-already present, and produces every table and figure into
-`maintained/output/`. Required packages: tidyverse, estimatr,
-modelsummary, knitr, kableExtra, gridExtra, here, and `attrition`, which
-`install_attrition.R` handles. Paths resolve through `here`, so nothing
-depends on the working directory. The full run takes about seven
-seconds. A successful run overwrites `maintained/output/`, which is
-committed: **`git diff` on that folder is the reproduction check.** The
-three PDF figures differ on every run because a PDF records the time it
-was written; the CSV, TeX and PNG output comes back byte-identical.
+That fetches the deposit, verifies its seven files, and produces every
+table and figure into `maintained/output/`. Required packages:
+tidyverse, estimatr, modelsummary, knitr, kableExtra, gridExtra, here,
+and `attrition` 1.0.0 or later, all from CRAN. Paths resolve through
+`here`, so nothing depends on the working directory. The full run takes
+about seven seconds. A successful run overwrites `maintained/output/`,
+which is committed: **`git diff` on that folder is the reproduction
+check.** The three PDF figures differ on every run because a PDF records
+the time it was written; the CSV, TeX and PNG output comes back
+byte-identical.
 
 # Summary
 
@@ -179,32 +178,32 @@ Original archive reproducibility, checked against R 4.6.0 on 1 August
 
 The deposit is unusually well prepared in one respect and unusually
 exposed in another. It bundles the source tarballs of both packages the
-analysis depends on, `attrition` and `commarobust`, neither of which has
-ever been on CRAN. That is the right instinct, and it is what makes the
-appendix script reproducible today. The README then undercuts it: it
-recommends installing from GitHub instead, calling that route “easy,”
-and offers the tarballs only “in the interest of full replicability.”
-Ten years on, the easy route is the broken one.
+analysis depends on, `attrition` and `commarobust`, neither of which was
+on CRAN when the paper was published. That is the right instinct, and it
+is what makes the appendix script reproducible today. The README then
+undercuts it: it recommends installing from GitHub instead, calling that
+route “easy,” and offers the tarballs only “in the interest of full
+replicability.” Ten years on, the easy route is the broken one.
 
 ## The two packages
 
-`attrition` implements the paper’s method and is still on GitHub. The
-deposited version is 0.0.0.9000 and the current one is 1.0.0, and the
-two no longer agree everywhere. 1.0.0 fixed the Imbens-Manski critical
-value, which had been found by minimising an absolute value over a fixed
-interval that only covers alpha near 0.05, so the interval bounds move
-by about 2e-09 relative here and would move much more at another
-significance level. Every point estimate is unchanged. 1.0.0 also
-renamed the six quantities its estimators return, onto broom’s names,
-and reports the uncertainty as a standard error where 0.0.0.9000
-reported a variance. The maintained rewrite is written against the
-current package and `install_attrition.R` halts if an older one is
-installed, since the old names would otherwise fill these tables with
-`NA` rather than fail. The deposited tarball is still what the scripts
-in `original/` are written against, and it still runs them;
-`install_attrition.R` installs it when `attrition` is absent, because
-the tarball’s checksum is pinned in `original_manifest.csv` and a GitHub
-repository’s contents are not.
+`attrition` implements the paper’s method and has been on CRAN since
+September 2026. The deposited version is 0.0.0.9000 and the current one
+is 1.0.0, and the two no longer agree everywhere. 1.0.0 fixed the
+Imbens-Manski critical value, which had been found by minimising an
+absolute value over a fixed interval that only covers alpha near 0.05,
+so the interval bounds move by about 2e-09 relative here and would move
+much more at another significance level. Every point estimate is
+unchanged. 1.0.0 also renamed the six quantities its estimators return,
+onto broom’s names, and reports the uncertainty as a standard error
+where 0.0.0.9000 reported a variance. The maintained rewrite is written
+against the CRAN release and `maintained/helpers.R` halts if an older
+one is installed, since the old names would otherwise fill these tables
+with `NA` rather than fail. The deposited tarball is still what the
+scripts in `original/` are written against, and it still runs them:
+`ground_truth/run_archive.R` installs it into a temporary library, apart
+from the CRAN release, and its checksum is pinned in
+`original_manifest.csv`.
 
 `commarobust` is a different case. It was the author’s prototype for
 robust standard errors around `lm()`, and it was superseded by

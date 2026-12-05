@@ -20,7 +20,6 @@ paper:
     to the published article are listed in https://github.com/active-maintenance-aec/coppock_etal_2017/blob/main/coppock_etal_2017_errata.pdf
   dependencies:
     - attrition
-    - commarobust
     - estimatr
     - excheckr
     - gridExtra
@@ -28,7 +27,6 @@ paper:
     - kableExtra
     - knitr
     - modelsummary
-    - remotes
     - tidyverse
 maintainer:
   name: Alexander Coppock

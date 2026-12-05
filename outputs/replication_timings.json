@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-05T03:57:52Z",
+  "generated_at": "2026-12-05T14:36:59Z",
   "steps": {
     "tab_1": {
-      "seconds": 1.275,
+      "seconds": 0.955,
       "status": "ok",
-      "recorded_at": "2026-12-05T03:57:48Z",
+      "recorded_at": "2026-12-05T14:36:56Z",
       "engine": "r"
     },
     "tab_2": {
       "seconds": 0.032,
       "status": "ok",
-      "recorded_at": "2026-12-05T03:57:48Z",
+      "recorded_at": "2026-12-05T14:36:56Z",
       "engine": "r"
     },
     "tab_3": {
-      "seconds": 0.039,
+      "seconds": 0.036,
       "status": "ok",
-      "recorded_at": "2026-12-05T03:57:48Z",
+      "recorded_at": "2026-12-05T14:36:56Z",
       "engine": "r"
     },
     "tab_a1": {
-      "seconds": 0.435,
+      "seconds": 0.372,
       "status": "ok",
-      "recorded_at": "2026-12-05T03:57:49Z",
+      "recorded_at": "2026-12-05T14:36:56Z",
       "engine": "r"
     },
     "tab_a2": {
       "seconds": 0.029,
       "status": "ok",
-      "recorded_at": "2026-12-05T03:57:49Z",
+      "recorded_at": "2026-12-05T14:36:56Z",
       "engine": "r"
     },
     "fig_1": {
-      "seconds": 1.459,
+      "seconds": 1.373,
       "status": "ok",
-      "recorded_at": "2026-12-05T03:57:50Z",
+      "recorded_at": "2026-12-05T14:36:58Z",
       "engine": "r"
     },
     "fig_2": {
-      "seconds": 0.35,
+      "seconds": 0.351,
       "status": "ok",
-      "recorded_at": "2026-12-05T03:57:50Z",
+      "recorded_at": "2026-12-05T14:36:58Z",
       "engine": "r"
     },
     "fig_a1": {
-      "seconds": 1.217,
+      "seconds": 1.239,
       "status": "ok",
-      "recorded_at": "2026-12-05T03:57:52Z",
+      "recorded_at": "2026-12-05T14:36:59Z",
       "engine": "r"
     }
   }
