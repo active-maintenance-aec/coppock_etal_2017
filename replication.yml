@@ -21,7 +21,8 @@ paper:
   dependencies:
     - attrition
     - estimatr
-    - excheckr
+    - name: excheckr
+      github: acoppock/excheckr
     - gridExtra
     - here
     - kableExtra
